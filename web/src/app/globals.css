@@ -1,0 +1,76 @@
+/* Tailwind base */
+@import "tailwindcss";
+
+/* =========================
+   CSS Variables (Root)
+========================= */
+:root {
+  --color-primary: #137fec;
+
+  --background-light: #f6f7f8;
+  --background-dark: #101922;
+
+  --panel-dark: #1c2127;
+  --border-dark: #3b4754;
+
+  --muted-blue: #9dabb9;
+  --hint-gray: #505f70;
+
+  --radius-default: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+}
+
+/* =========================
+   Tailwind Theme (Inline)
+   Tailwind v4 style
+========================= */
+@theme inline {
+  --font-display: "Plus Jakarta Sans", sans-serif;
+
+  --color-primary: var(--color-primary);
+  --color-background-light: var(--background-light);
+  --color-background-dark: var(--background-dark);
+  --color-panel-dark: var(--panel-dark);
+  --color-border-dark: var(--border-dark);
+  --color-muted-blue: var(--muted-blue);
+  --color-hint-gray: var(--hint-gray);
+
+  --radius: var(--radius-default);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
+}
+
+/* =========================
+   Base Body Styles
+========================= */
+body {
+  font-family: var(--font-display);
+  background-color: var(--background-dark);
+  color: white;
+}
+
+/* =========================
+   Material Symbols
+========================= */
+.material-symbols-outlined {
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+}
+
+/* =========================
+   Scrollbar Utilities
+========================= */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
